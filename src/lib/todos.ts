@@ -21,3 +21,7 @@ export function toggleTodo(todos: Todo[], id: string): Todo[] {
     todo.id === id ? { ...todo, done: !todo.done } : todo,
   );
 }
+
+export function clearCompleted(todos: Todo[]): Todo[] {
+  return todos.filter((todo) => !todo.done);
+}

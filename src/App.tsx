@@ -1,5 +1,5 @@
 import { useState, type FormEvent } from 'react';
-import { addTodo, toggleTodo, type Todo } from './lib/todos';
+import { addTodo, clearCompleted, toggleTodo, type Todo } from './lib/todos';
 import './App.css';
 
 export default function App() {
@@ -61,8 +61,19 @@ export default function App() {
         )}
 
         <footer className="summary">
-          <span>剩余 {remaining} 项</span>
-          <span>已完成 {completed} 项</span>
+          <div className="summary-stats">
+            <span>剩余 {remaining} 项</span>
+            <span>已完成 {completed} 项</span>
+          </div>
+          {completed > 0 && (
+            <button
+              type="button"
+              className="clear-button"
+              onClick={() => setTodos((current) => clearCompleted(current))}
+            >
+              清除已完成
+            </button>
+          )}
         </footer>
       </section>
     </main>
