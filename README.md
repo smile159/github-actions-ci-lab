@@ -2,6 +2,8 @@
 
 用一个小型 React 前端项目验证 GitHub Actions CI 流水线。详细验证过程与结论见后续提交的 `VERIFICATION.md`。
 
+> 当前验证进展：核心 CI、依赖缓存、并发取消与 PR 门禁已完成实测。
+
 ## 技术栈
 
 - Vite + React + TypeScript
