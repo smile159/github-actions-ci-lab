@@ -122,11 +122,34 @@ h1 {
 
 .summary {
   display: flex;
+  align-items: center;
   justify-content: space-between;
+  gap: 12px;
   padding-top: 16px;
   border-top: 1px solid #f3f4f6;
   color: #6b7280;
   font-size: 14px;
+}
+
+.summary-stats {
+  display: flex;
+  gap: 16px;
+}
+
+.clear-button {
+  padding: 6px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  color: #374151;
+  background: #ffffff;
+  font-size: 13px;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.clear-button:hover {
+  border-color: #2563eb;
+  color: #2563eb;
 }
 
 .sr-only {
