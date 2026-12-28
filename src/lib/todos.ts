@@ -23,6 +23,5 @@ export function toggleTodo(todos: Todo[], id: string): Todo[] {
 }
 
 export function clearCompleted(todos: Todo[]): Todo[] {
-  // Deliberate bug for the first commit: keeps completed items instead of removing them.
-  return todos.filter((todo) => todo.done);
+  return todos.filter((todo) => !todo.done);
 }
